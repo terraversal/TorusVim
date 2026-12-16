@@ -9,6 +9,8 @@ vim.o.termguicolors = true
 local c = {
   -- UI & Backgrounds
   bg            = "#180033", -- editor.background
+
+  
   bg_dark       = "#160d1b", -- sideBar.background
   bg_darker     = "#09011f", -- panel.background
   bg_gutter     = "#17002a", -- editorGutter.background
