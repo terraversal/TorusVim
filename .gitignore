@@ -1,0 +1,7 @@
+# Ignore swap and backup files
+*.swp
+*.swo
+*~
+
+# Ignore macOS folder metadata
+.DS_Store
